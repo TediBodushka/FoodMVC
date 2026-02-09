@@ -1,0 +1,25 @@
+﻿@model BusinessLayer.Food
+@{
+    ViewData["Title"] = "Delete Food";
+}
+
+<div class="card">
+    <h2>Delete Food</h2>
+    <p class="muted">This action cannot be undone.</p>
+
+    <div style="margin-top:10px;">
+        <p><b>Name:</b> @Model.Name</p>
+        <p><b>Quantity:</b> @Model.Quantity</p>
+        <p><b>Price:</b> @Model.Price</p>
+        <p><b>User:</b> @(Model.User?.UserName ?? "-")</p>
+    </div>
+
+    <form asp-action="Delete" method="post" style="margin-top:14px;">
+        <input type="hidden" name="id" value="@Model.Id" />
+
+        <div style="display:flex; gap:10px;">
+            <button class="btn btn-danger" type="submit">Delete</button>
+            <a class="btn" asp-action="Index">Cancel</a>
+        </div>
+    </form>
+</div>

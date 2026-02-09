@@ -1,0 +1,13 @@
+C:\Users\Tedi\source\repos\Izpitvane3PT\BusinessLayer\bin\Debug\net9.0\BusinessLayer.deps.json
+C:\Users\Tedi\source\repos\Izpitvane3PT\BusinessLayer\bin\Debug\net9.0\BusinessLayer.dll
+C:\Users\Tedi\source\repos\Izpitvane3PT\BusinessLayer\bin\Debug\net9.0\BusinessLayer.pdb
+C:\Users\Tedi\source\repos\Izpitvane3PT\BusinessLayer\obj\Debug\net9.0\BusinessLayer.csproj.AssemblyReference.cache
+C:\Users\Tedi\source\repos\Izpitvane3PT\BusinessLayer\obj\Debug\net9.0\BusinessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tedi\source\repos\Izpitvane3PT\BusinessLayer\obj\Debug\net9.0\BusinessLayer.AssemblyInfoInputs.cache
+C:\Users\Tedi\source\repos\Izpitvane3PT\BusinessLayer\obj\Debug\net9.0\BusinessLayer.AssemblyInfo.cs
+C:\Users\Tedi\source\repos\Izpitvane3PT\BusinessLayer\obj\Debug\net9.0\BusinessLayer.csproj.CoreCompileInputs.cache
+C:\Users\Tedi\source\repos\Izpitvane3PT\BusinessLayer\obj\Debug\net9.0\BusinessLayer.sourcelink.json
+C:\Users\Tedi\source\repos\Izpitvane3PT\BusinessLayer\obj\Debug\net9.0\BusinessLayer.dll
+C:\Users\Tedi\source\repos\Izpitvane3PT\BusinessLayer\obj\Debug\net9.0\refint\BusinessLayer.dll
+C:\Users\Tedi\source\repos\Izpitvane3PT\BusinessLayer\obj\Debug\net9.0\BusinessLayer.pdb
+C:\Users\Tedi\source\repos\Izpitvane3PT\BusinessLayer\obj\Debug\net9.0\ref\BusinessLayer.dll

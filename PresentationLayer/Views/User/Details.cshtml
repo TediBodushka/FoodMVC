@@ -1,0 +1,16 @@
+﻿@model BusinessLayer.User
+@{
+    ViewData["Title"] = "User Details";
+}
+
+<div class="card">
+    <div class="header-row">
+        <h2>User Details</h2>
+        <a class="btn" asp-action="Index">Back</a>
+    </div>
+
+    <p><b>Id:</b> @ViewBag.DisplayId</p>
+    <p><b>Username:</b> @Model.UserName</p>
+    <p><b>Email:</b> @Model.Email</p>
+    <p><b>Telephone:</b> @Model.Telephone</p>
+</div>

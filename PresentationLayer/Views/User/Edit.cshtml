@@ -1,0 +1,35 @@
+﻿@model BusinessLayer.User
+@{
+    ViewData["Title"] = "Edit User";
+}
+
+<div class="card" style="max-width:620px; margin:0 auto;">
+    <div class="header-row">
+        <h2>Edit User</h2>
+        <a class="btn" asp-action="Index">Back</a>
+    </div>
+
+    <form asp-action="Edit" method="post">
+        <input type="hidden" asp-for="Id" />
+
+        <div class="form-row">
+            <label>Username</label>
+            <input value="@Model.UserName" disabled />
+        </div>
+
+        <div class="form-row">
+            <label asp-for="Email"></label>
+            <input asp-for="Email" />
+        </div>
+
+        <div class="form-row">
+            <label asp-for="Telephone"></label>
+            <input asp-for="Telephone" />
+        </div>
+
+        <div class="actions">
+            <button class="btn btn-primary" type="submit">Save</button>
+            <a class="btn" asp-action="Index">Cancel</a>
+        </div>
+    </form>
+</div>

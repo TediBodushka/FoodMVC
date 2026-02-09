@@ -1,0 +1,15 @@
+﻿@using Microsoft.AspNetCore.Identity
+@using BusinessLayer
+@inject SignInManager<User> SignInManager
+@inject UserManager<User> UserManager
+
+@if (SignInManager.IsSignedIn(User))
+{
+    <span>Hello, @User.Identity?.Name!</span>
+    <a asp-controller="User" asp-action="Logout">Logout</a>
+}
+else
+{
+    <a asp-controller="User" asp-action="Login">Login</a>
+    <a asp-controller="User" asp-action="Register">Register</a>
+}

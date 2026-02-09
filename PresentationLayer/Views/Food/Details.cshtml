@@ -1,0 +1,25 @@
+﻿@model BusinessLayer.Food
+@{
+    ViewData["Title"] = "Food Details";
+}
+
+<div class="card">
+    <div style="display:flex; justify-content:space-between; align-items:center; gap:12px;">
+        <h2 style="margin:0;">Food Details</h2>
+        <div style="display:flex; gap:10px;">
+            <a class="btn" asp-action="Edit" asp-route-id="@Model.Id">Edit</a>
+            <a class="btn btn-danger" asp-action="Delete" asp-route-id="@Model.Id">Delete</a>
+        </div>
+    </div>
+
+    <div style="margin-top:16px;">
+        <p><b>Name:</b> @Model.Name</p>
+        <p><b>Quantity:</b> @Model.Quantity</p>
+        <p><b>Price:</b> @Model.Price</p>
+        <p><b>User:</b> @(Model.User?.UserName ?? "-")</p>
+    </div>
+
+    <div style="margin-top:14px;">
+        <a class="btn" asp-action="Index">Back</a>
+    </div>
+</div>

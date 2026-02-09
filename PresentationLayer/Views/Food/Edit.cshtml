@@ -1,0 +1,44 @@
+﻿@model BusinessLayer.Food
+@{
+    ViewData["Title"] = "Edit Food";
+}
+
+<div class="card">
+    <h2>Edit Food</h2>
+
+    @Html.ValidationSummary(false, "", new { @class = "muted" })
+
+    <form asp-action="Edit" method="post">
+        <input type="hidden" asp-for="Id" />
+
+        <div class="form-row">
+            <label asp-for="Name"></label>
+            <input asp-for="Name" />
+            <span class="muted">@Html.ValidationMessageFor(m => m.Name)</span>
+        </div>
+
+        <div class="form-row">
+            <label asp-for="Quantity"></label>
+            <input asp-for="Quantity" />
+            <span class="muted">@Html.ValidationMessageFor(m => m.Quantity)</span>
+        </div>
+
+        <div class="form-row">
+            <label asp-for="Price"></label>
+            <input asp-for="Price" />
+            <span class="muted">@Html.ValidationMessageFor(m => m.Price)</span>
+        </div>
+
+        <div class="form-row">
+            <label>User</label>
+            <select asp-for="UserId" asp-items="ViewBag.Users">
+                <option value="">-- none --</option>
+            </select>
+        </div>
+
+        <div style="display:flex; gap:10px; margin-top:14px;">
+            <button class="btn btn-primary" type="submit">Save</button>
+            <a class="btn" asp-action="Index">Back</a>
+        </div>
+    </form>
+</div>

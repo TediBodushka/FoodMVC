@@ -1,0 +1,49 @@
+﻿@model BusinessLayer.Food
+@{
+    ViewData["Title"] = "Create Food";
+}
+
+<div class="card" style="max-width:620px; margin:0 auto;">
+    <div style="display:flex; justify-content:space-between; align-items:center; gap:12px;">
+        <h2 style="margin:0;">Create Food</h2>
+        <a class="btn" asp-action="Index">Back</a>
+    </div>
+
+    <p class="muted" style="margin-top:8px;">Fill the details and save.</p>
+
+    @Html.ValidationSummary(false, "", new { @class = "muted" })
+
+    <form asp-action="Create" method="post" style="margin-top:14px;">
+        <div class="form-row">
+            <label asp-for="Name"></label>
+            <input asp-for="Name" placeholder="e.g. Apples" />
+            <span class="muted">@Html.ValidationMessageFor(m => m.Name)</span>
+        </div>
+
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+            <div class="form-row" style="margin:0;">
+                <label asp-for="Quantity"></label>
+                <input asp-for="Quantity" placeholder="0" />
+                <span class="muted">@Html.ValidationMessageFor(m => m.Quantity)</span>
+            </div>
+
+            <div class="form-row" style="margin:0;">
+                <label asp-for="Price"></label>
+                <input asp-for="Price" placeholder="0.00" />
+                <span class="muted">@Html.ValidationMessageFor(m => m.Price)</span>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <label>User</label>
+            <select asp-for="UserId" asp-items="ViewBag.Users">
+                <option value="">-- none --</option>
+            </select>
+        </div>
+
+        <div style="display:flex; gap:10px; margin-top:14px;">
+            <button class="btn btn-primary" type="submit">Save</button>
+            <a class="btn" asp-action="Index">Cancel</a>
+        </div>
+    </form>
+</div>

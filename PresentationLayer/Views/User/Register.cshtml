@@ -1,0 +1,35 @@
+﻿@model BusinessLayer.User
+@{
+    ViewData["Title"] = "Register";
+}
+
+<div class="card" style="max-width:620px; margin:0 auto;">
+    <h2>Create account</h2>
+
+    <form asp-action="Register" method="post">
+        <div class="form-row">
+            <label asp-for="UserName"></label>
+            <input asp-for="UserName" />
+        </div>
+
+        <div class="form-row">
+            <label asp-for="Password"></label>
+            <input asp-for="Password" type="password" />
+        </div>
+
+        <div class="form-row">
+            <label asp-for="Email"></label>
+            <input asp-for="Email" />
+        </div>
+
+        <div class="form-row">
+            <label asp-for="Telephone"></label>
+            <input asp-for="Telephone" />
+        </div>
+
+        <div class="actions">
+            <button class="btn btn-primary" type="submit">Register</button>
+            <a class="btn" asp-action="Login">Login</a>
+        </div>
+    </form>
+</div>

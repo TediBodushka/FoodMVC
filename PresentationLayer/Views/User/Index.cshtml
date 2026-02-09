@@ -1,0 +1,56 @@
+﻿@model IEnumerable<BusinessLayer.User>
+@{
+    ViewData["Title"] = "Users";
+    var i = 0;
+}
+
+<div class="card">
+    <div style="display:flex; justify-content:space-between; align-items:center; gap:12px;">
+        <h2 style="margin:0;">Users</h2>
+        <a class="btn btn-primary" asp-action="Register">+ Register</a>
+    </div>
+
+    <div style="margin-top:14px; overflow:auto;">
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th style="width:70px;">#</th>
+                    <th>Username</th>
+                    <th>Email</th>
+                    <th>Telephone</th>
+                    <th style="width:240px;"></th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var u in Model)
+                {
+                    i++;
+                    <tr>
+                        <td class="muted">@i</td>
+                        <td>@u.UserName</td>
+                        <td>@u.Email</td>
+                        <td>@(string.IsNullOrWhiteSpace(u.Telephone) ? "-" : u.Telephone)</td>
+                        <td class="actions" style="white-space:nowrap;">
+                            <a class="btn"
+                               asp-action="Details"
+                               asp-route-id="@u.Id"
+                               asp-route-displayId="@i">Details</a>
+
+                            @if (User.IsInRole("Admin"))
+                            {
+                                <a class="btn" asp-action="Edit" asp-route-id="@u.Id">Edit</a>
+                                <a class="btn" asp-action="ResetPassword" asp-route-id="@u.Id">Reset Password</a>
+                                <a class="btn btn-danger" asp-action="Delete" asp-route-id="@u.Id">Delete</a>
+                            }
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+        @if (!Model.Any())
+        {
+            <p class="muted" style="margin-top:12px;">No users yet.</p>
+        }
+    </div>
+</div>
